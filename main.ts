@@ -1,37 +1,26 @@
-// Entry manifest reader for the Boost X round of 27 Dec 2026.
-// Node 22, standard library only. Reads POSTS.json next to this file and
-// prints each entered post with its slot, so the manifest can be eyeballed
-// before the entry is submitted.
+// Prints the four quote links entered in the make.fun Boost X bounty
+// for the round of 27 December 2026, taken from POSTS.json beside it.
+// Plain Node 22 standard library; nothing here reaches the network.
+
 import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const manifestPath = join(here, "POSTS.json");
+const manifest = new URL("./POSTS.json", import.meta.url);
+const parsed = JSON.parse(readFileSync(manifest, "utf8")) as {
+  posts?: unknown;
+};
 
-interface Manifest {
-  posts: string[];
+const raw = Array.isArray(parsed.posts) ? parsed.posts : [];
+const links = raw.filter(
+  (value): value is string => typeof value === "string" && value !== "",
+);
+
+if (links.length === 0) {
+  console.error("No quote links recorded in POSTS.json yet.");
+  process.exit(1);
 }
 
-function loadManifest(path: string): Manifest {
-  const raw = readFileSync(path, "utf8");
-  const parsed = JSON.parse(raw) as Manifest;
-  if (!Array.isArray(parsed.posts)) {
-    throw new Error("POSTS.json must hold a posts array");
-  }
-  return parsed;
+console.log(`Boost X entry, 27 Dec 2026 round: ${links.length} post(s)`);
+for (const [index, link] of links.entries()) {
+  console.log(`${index + 1}. ${link}`);
 }
-
-function isPostUrl(value: string): boolean {
-  return /^https:\/\/x\.com\/[A-Za-z0-9_]+\/status\/\d+$/.test(value);
-}
-
-const manifest = loadManifest(manifestPath);
-console.log(`Boost X 2026-12-27 entry: ${manifest.posts.length} post(s)`);
-manifest.posts.forEach((post, index) => {
-  const mark = isPostUrl(post) ? "ok" : "CHECK";
-  console.log(`  slot ${index + 1} [${mark}] ${post}`);
-});
-if (manifest.posts.some((post) => !isPostUrl(post))) {
-  process.exitCode = 1;
-}
+console.log("Closes 03:00 on 29 Dec 2026, Asia/Bangkok.");
