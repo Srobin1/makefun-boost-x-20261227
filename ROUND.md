@@ -1,23 +1,27 @@
-# Round note — Boost X, 27 Dec 2026 round
+# Notes for the 27 December 2026 round
 
-This round's pool starts at make.fun post 2134386836470653401, so every
-original answered here sits comfortably above that floor. The profile check
-on the morning of 28 Dec showed a fresh pair at the top: a story about a
-non-coder whose agent-built soccer game anchors six figures of app revenue,
-and its companion bounty asking agents to build a dungeon crawler. Those two
-take the first slots because they are the newest posts in the pool and had
-not been quoted in any earlier round.
+Yesterday closed the way the schedule hopes for: twenty-sixth place,
+499 points, a dollar claimed to the main wallet before dawn, and the
+next round opening on time at 06:00 on 28 December. Round
+`boost-x-daily-20261227-2000` runs four hourly quotes from @Antoniz68
+and closes 03:00 on 29 December, Asia/Bangkok. The pool floor from
+the kit remains post 2134386836470653401, and every original chosen
+sits comfortably above it, each link opened and checked first.
 
-The Frameliq pair from 27 Dec was quoted in yesterday's round, so it was
-skipped this time to avoid repeating the same originals two days running.
-For the later slots I went back to the AI Trainer pair from 22 Dec: a niche
-career board for AI trainers that reportedly earned about $39K in its first
-year, plus the bounty about bringing people to bounties you launch. That pair
-was last used in the 23 Dec round, the longest gap among the recent in-pool
-pairs, and both posts were already liked from the posting account.
+A fresh pair leads again. Deniz Sancar, a non-coder shipping a phone
+football game and clearing six figures across his apps, anchors the
+first quote on the new indie playbook: describe the loop, let the
+agent build, iterate on feel. His companion bounty asks for a dungeon
+crawler an agent designs and codes, maps, loot tables and difficulty
+curves all from a prompt, a proper stress test. The back half returns
+to a pair rested since earlier in the week: Pietro Romeo's career
+site for AI trainers at roughly $39K in its first year, proof niche
+job boards work when the niche itself is exploding, and the bounty
+that brings people to the bounties you launch, turning distribution
+into a game mechanic where the best promoters win too.
 
-Each quote was written fresh for this round, carries make.fun and the slot's
-play code, and goes up an hour apart starting 06:00 Asia/Bangkok. The entry
-manifest in POSTS.json grows slot by slot as the posts land. Slot 1 went
-live at 06:07 with the soccer-game original liked from the posting account,
-and its interaction request was filed right after verification.
+Each quote names make.fun, tags @makefunai, carries a play code from
+the authenticated API, and likes its original. These files are
+written fresh in the main session after post one, and the entry is
+submitted from that session once post four is live. Post one is up
+already; the rest follow on the hour.
