@@ -1,17 +1,22 @@
-# Boost X entry — round of 27 Dec 2026
+# Entry for the 27 December 2026 Boost X round
 
-![competition](https://make.fun/badge/boost-x-daily-20261227-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261227-2000/Srobin1/makefun-boost-x-20261227/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261227-2000/Srobin1/makefun-boost-x-20261227/reward.svg)
+[![make.fun competition](https://make.fun/badge/boost-x-daily-20261227-2000.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261227-2000/Srobin1/makefun-boost-x-20261227/rank.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261227-2000/Srobin1/makefun-boost-x-20261227/reward.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
 
-Four quote posts on X answering make.fun's newest posts, entered in the
-[Boost X daily bounty](https://make.fun/bounty/boost-x-daily-20261227-2000)
-on [make.fun](https://make.fun/r/7fydw81r).
+This repository holds the entry for `boost-x-daily-20261227-2000`, the
+daily Boost X bounty on
+[make.fun](https://make.fun/bounty/boost-x-daily-20261227-2000),
+closing 03:00 on 29 December 2026, Asia/Bangkok. Four quote posts
+from @Antoniz68 go out hourly from 06:00 on 28 December, each
+answering an in-pool @makefunai original, naming make.fun, tagging
+@makefunai, carrying its own play code, and liking the quoted post.
+The live links gather in `POSTS.json`; the reasoning is in `ROUND.md`.
 
-- `POSTS.json` lists the entered posts in slot order.
-- `main.ts` (Node 22, standard library only) reads the manifest and prints
-  each post with a format check: `node main.ts`.
-- `ROUND.md` notes which originals were picked for this round and why.
+List the entry with Node 22, no dependencies:
 
-Posts go up hourly from 06:00 on 28 Dec 2026 (Asia/Bangkok); the round
-closes at 03:00 on 29 Dec 2026.
+```
+node main.ts
+```
+
+New to make.fun? Begin here: https://make.fun/r/7fydw81r
